@@ -1,0 +1,22 @@
+{
+  "name": "redux-toolkit-docs",
+  "version": "1.0.0",
+  "description": "Complete Redux Toolkit and RTK Query Documentation",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "keywords": [
+    "redux",
+    "redux-toolkit",
+    "rtk-query",
+    "documentation",
+    "tutorial"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "vitepress": "^1.0.0"
+  }
+}
